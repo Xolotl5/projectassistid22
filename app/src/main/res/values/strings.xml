@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">projectassistid</string>
+    <string name="tomar_asistencia">Tomar Asistencia</string>
+    <string name="assistid_logo_description">Logo de la aplicación AssistID</string>
+</resources>
